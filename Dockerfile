@@ -20,7 +20,7 @@
 # was built against; test/compose-pin.test.js enforces that.
 
 # ---------------------------------------------------------------------------
-FROM node:24.22.3-alpine3.24@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 AS build
+FROM node:26.15.0-alpine3.24@sha256:5ad993aa6dbdfde1ee44f2e9d3cfba127e9985815965d4269b7ade77b54a8392 AS build
 WORKDIR /app
 ARG PNPM_VERSION=11.25.0
 # The install-time postinstall hook (a CSS build) is skipped; `pnpm run build`
